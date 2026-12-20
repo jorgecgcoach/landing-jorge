@@ -590,9 +590,9 @@
   if (quiz) {
     var steps = $$('.quiz-step', quiz);
     var answers = {};
-    var FORM = 'https://forms.gle/8XDFzYppSX3WDDYw8';
+    var FORM = 'https://wa.me/34722663744?text=Hola%20Jorge%2C%20quiero%20solicitar%20una%20revisi%C3%B3n%20sobre%20mi%20dolor%20de%20espalda%20para%20ver%20c%C3%B3mo%20podr%C3%ADa%20solucionarse.';
     var DM = 'https://ig.me/m/jorgeecantos';
-    var G_ENTRENO = 'https://claude.ai/artifact/CoZowM2wDUfaouhGhjx1YV';
+    var G_ENTRENO = 'https://claude.ai/artifact/V8bZkJT4zvkuQY9ELNEtMu';
     var G_HERNIA = 'https://claude.ai/artifact/FKhpho1Y9qiiU35FKDiA19';
     var sportTxt = { fuerza: 'en el gimnasio', crossfit: 'en CrossFit', hyrox: 'en Hyrox', volver: 'al volver a entrenar' };
 
@@ -602,7 +602,7 @@
       if (goal === 'plan') {
         r = {
           t: 'Solicita tu valoración inicial',
-          d: 'Quieres un plan hecho para ti. Rellena el formulario y en la videollamada vemos tu caso ' + sp + ' y cómo te ayudaría la asesoría 1:1 de 12 semanas.',
+          d: 'Quieres un plan hecho para ti. Escríbeme por WhatsApp y en la videollamada vemos tu caso ' + sp + ' y cómo te ayudaría la asesoría 1:1 de 12 semanas.',
           cta: ['Solicitar valoración', FORM], alt: ['Prefiero escribirte por Instagram', DM]
         };
       } else if (pain === 'hernia') {
